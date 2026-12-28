@@ -86,7 +86,7 @@ If you would like to reach me, please email [xinyihou@hust.edu.cn](xinyihou@hust
 * **ClauseBench: Enhancing Software License Analysis with Clause-Level Benchmarking**  [<span class="pdf">PDF</span>](https://xinyi-hou.github.io/files/ke2024clausebench.pdf) [<span class="doi">DOI</span>](https://www.computer.org/csdl/proceedings-article/icse-companion/2025/368300a255/27vT8Xu9aBG) [<span class="repo">Repo</span>](https://github.com/security-pride/CLAUSEBENCH)
     <br>Qiang Ke\*, **Xinyi Hou**\*, Yanjie Zhao, Haoyu Wang
     <br>*<span style="color:#cd3278">\[ICSE 2025\]</span> The 47th IEEE/ACM International Conference on Software Engineering, Industry Challenge Track*
-* **Toward Understanding Bugs in Vector Database Management Systems** [<span class="pdf">PDF</span>](https://xinyi-hou.github.io/files/xie2025toward.pdf)
+* **Understanding Bugs in Vector Database Management Systems** [<span class="pdf">PDF</span>](https://xinyi-hou.github.io/files/xie2026understanding.pdf) [<span class="doi">DOI</span>](https://dl.acm.org/doi/pdf/10.1145/3834680.3834694)
     <br>Yinglin Xie\*, **Xinyi Hou**\*, Yanjie Zhao, Shenao Wang, Kai Chen, Haoyu Wang
     <br>*<span style="color:#cd3278">\[Internetware 2026\]</span> The 17th International Conference on Internetware*
 * **GPTZoo: A Large-scale Dataset of GPTs for the Research Community** [<span class="pdf">PDF</span>](https://xinyi-hou.github.io/files/hou2024gptzoo.pdf) [<span class="doi">DOI</span>](https://dl.acm.org/doi/10.1145/3691620.3695309) [<span class="repo">Repo</span>](https://github.com/security-pride/GPTZoo)
